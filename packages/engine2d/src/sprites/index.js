@@ -1,3 +1,3 @@
 export * from './atlas.js';
 export * from './animator.js';
-export { default as Sprite } from './sprite.js';
+export { Sprite } from './sprite.js';
